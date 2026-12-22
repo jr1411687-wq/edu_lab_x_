@@ -94,17 +94,17 @@ Use `pnpm run` to inspect the scripts available in the current checkout.
 
 ## Repository structure
 
-The project is organized around the Next.js application and supporting resources. Important areas include:
+The project uses a single full-stack Next.js App Router architecture organized under `src/`. See **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)** for a full walkthrough of frontend, backend, API, and feature folders.
 
-- `app/` — application routes and pages
-- `components/` — reusable interface components
-- `data/` — practical and subject data
-- `public/` — public web assets
-- `mpmc-assets/` — MPMC learning assets
-- `package.json` — project scripts and dependencies
-- `pnpm-lock.yaml` — dependency lockfile
-
-The structure may evolve as features are added.
+- `src/app/` — Next.js routes (`(marketing)`, `(portal)`) and backend REST endpoints (`api/`)
+- `src/features/` — domain-grouped frontend features (`labs`, `branches`, `campus-map`, `simulators`)
+- `src/components/` — shared reusable UI (`layout/`, `ui/`)
+- `src/server/` — server-side services and repositories
+- `src/services/` — typed frontend API client helpers
+- `src/data/` — curriculum metadata and practical experiment data
+- `src/types/` & `src/lib/` — shared TypeScript types and constants
+- `public/assets/` — diagrams, trainer photos, and static web assets
+- `docs/` — architecture and installation guides
 
 ## Contribution and development
 
