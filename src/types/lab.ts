@@ -2,6 +2,7 @@ export type Lab = {
   slug: string;
   title: string;
   shortName?: string;
+  semester?: number;
   desc: string;
   overview?: string;
   objectives?: string[];

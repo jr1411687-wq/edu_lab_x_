@@ -34,6 +34,7 @@ export const allBranches: Branch[] = [
         slug: "digital-signal-processing",
         title: "Digital Signal Processing (DSP)", 
         shortName: "DSP",
+        semester: 5,
         desc: "Simulate discrete-time signals, systems, and digital filter design.",
         overview: "Digital Signal Processing (DSP) involves the mathematical manipulation of an information signal to modify or improve it. This lab provides an interactive environment to understand how continuous analog signals are converted to digital, processed using algorithms, and converted back.",
         objectives: [
@@ -50,17 +51,19 @@ export const allBranches: Branch[] = [
         history: "DSP became practical in the 1960s with the development of the Fast Fourier Transform (FFT) algorithm by Cooley and Tukey. Before this, the computational load was too heavy. Today, DSP is the backbone of everything from your smartphone's audio processing to advanced medical imaging.",
         image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=800&auto=format&fit=crop"
       },
-      { title: "Analog and Digital Communication", slug: "analog-digital-communication", shortName: "ADC", desc: "Explore modulation techniques, transmitters, receivers, and communication systems." },
-      { title: "Digital Electronics (DE)", slug: "digital-electronics", shortName: "DE", desc: "Study logic gates, flip-flops, counters, and sequential circuit design." },
+      { title: "Analog and Digital Communication Systems", slug: "analog-digital-communication", shortName: "ADC", semester: 5, desc: "Explore modulation techniques, transmitters, receivers, and communication systems." },
+      { title: "Digital Electronics (DE)", slug: "digital-electronics", shortName: "DE", semester: 3, desc: "Study logic gates, flip-flops, counters, and sequential circuit design." },
       { title: "Basic Electronics (BE)", slug: "basic-electronics", shortName: "BE", desc: "Fundamental concepts of semiconductor diodes, transistors, and basic electronic circuits." },
       { title: "Analog and Digital Circuits", slug: "analog-digital-circuits", shortName: "ADC", desc: "Hands-on experiments with analog/digital ICs and complex circuit design." },
-      { title: "Signals and Systems (S&S)", slug: "signals-systems", shortName: "S&S", desc: "Analyze continuous and discrete signals in time and frequency domains." },
-      { title: "Electronic Devices and Circuits (EDC)", slug: "electronic-devices-circuits", shortName: "EDC", desc: "Study semiconductor physics, diodes, BJTs, and MOSFET characteristics." },
-      { title: "Computer Networks (CN)", slug: "computer-networks", shortName: "CN", desc: "Simulate network topologies, routing algorithms, and data communication protocols." },
+      { title: "Signals and Systems (S&S)", slug: "signals-systems", shortName: "S&S", semester: 3, desc: "Analyze continuous and discrete signals in time and frequency domains." },
+      { title: "Electronic Devices and Circuits (EDC)", slug: "electronic-devices-circuits", shortName: "EDC", semester: 3, desc: "Study semiconductor physics, diodes, BJTs, and MOSFET characteristics." },
+      { title: "Computer Networks (CN)", slug: "computer-networks", shortName: "CN", semester: 4, desc: "Simulate network topologies, routing algorithms, and data communication protocols." },
+      { title: "Object-Oriented Programming (OOPS)", slug: "object-oriented-programming", shortName: "OOPS", semester: 4, desc: "Learn classes, objects, inheritance, polymorphism, and modular software design." },
       {
         title: "Microprocessors and Microcontrollers (MPMC)",
         slug: "microprocessors-microcontrollers",
         shortName: "MPMC",
+        semester: 5,
         desc: "Study microprocessor and microcontroller architecture, trainer kits and 8085 assembly-language programming.",
         overview: "The Microprocessors and Microcontrollers Laboratory introduces students to programmable digital processing systems. The practical sequence begins with the 8085 microprocessor trainer and microcontroller trainer hardware, then develops assembly-language programming skills through 16-bit addition/subtraction and 8-bit multiplication. The supplied MPS 85-3 manual and practical sheets are presented alongside labelled teaching diagrams, hardware photographs, opcode tables and step-by-step explanations.",
         objectives: [
@@ -73,7 +76,7 @@ export const allBranches: Branch[] = [
         ]
       },
       { title: "VLSI Design", slug: "vlsi-design", shortName: "VLSI", desc: "Simulate CMOS logic design, layout techniques, and hardware description languages." },
-      { title: "Analog Electronics (AE)", slug: "analog-electronics", shortName: "AE", desc: "Core analog circuits including operational amplifiers and feedback amplifiers." }
+      { title: "Analog Electronics (AE)", slug: "analog-electronics", shortName: "AE", semester: 4, desc: "Core analog circuits including operational amplifiers and feedback amplifiers." }
     ]
   },
   {
