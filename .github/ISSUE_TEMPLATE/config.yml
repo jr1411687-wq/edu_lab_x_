@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Architecture Guide
+    url: https://github.com/jr1411687-wq/edu_lab_x_/blob/main/docs/ARCHITECTURE.md
+    about: Read how frontend, backend, API, and simulator folders are organized before opening an issue.

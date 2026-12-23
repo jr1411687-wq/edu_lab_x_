@@ -1,26 +1,25 @@
 ---
 name: Bug Report
-about: Report a bug or unexpected behavior in EduLabX
+about: Report a broken page, simulator bug, or API error in EduLabX
 title: "[Bug]: "
 labels: bug
 assignees: ""
 ---
 
 ## Describe the Bug
-A clear and concise description of what went wrong.
+A clear and concise description of what is broken.
+
+## Where Did It Happen?
+- **Page / Route:** (e.g., `/branches/electronics`, `/labs/analog-digital-communication/experiment/am-generation-dsb`, `/api/labs`)
+- **Affected Area:** [ ] Frontend UI  [ ] Simulator (ADC/MPMC)  [ ] Backend API  [ ] Data/Content
 
 ## Steps to Reproduce
-1. Go to `'...'`
-2. Click on `'...'`
-3. Observe error: `'...'`
+1. Go to '...'
+2. Click on '...'
+3. See error
 
 ## Expected Behavior
-What you expected to happen instead.
+What should have happened instead?
 
-## Screenshots / Logs
-If applicable, add screenshots or terminal/browser console errors.
-
-## Environment
-- OS: [e.g. Ubuntu / Windows 11]
-- Browser: [e.g. Chrome / Brave / Firefox]
-- Page / Route: [e.g. `/branches/electronics`]
+## Screenshots / Terminal Error
+Paste any relevant screenshot or console error here.
