@@ -88,7 +88,7 @@ export default function CampusMapClient() {
   if (!leafletLoaded) {
     return (
       <div className="pt-48 text-center text-xl font-semibold text-gray-500">
-        Loading Interactive Map...
+        Loading Interactive Maps...
       </div>
     );
   }
