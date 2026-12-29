@@ -108,7 +108,7 @@ export const allBranches: Branch[] = [
     ]
   },
   {
-    slug: "civil",
+    slug: "Civil",
     title: "Civil Engineering",
     labs: [
       { title: "Structural Analysis Lab", slug: "structural-analysis", desc: "Analyze beams, trusses, and frames under various loads." },
